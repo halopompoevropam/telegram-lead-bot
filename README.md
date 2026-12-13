@@ -1,4 +1,5 @@
 <img width="524" height="897" alt="пример" src="https://github.com/user-attachments/assets/a93d7a69-e5cb-4b5b-8a48-f579c294b625" />
+
 # 📝 Telegram-бот для приёма заявок
 
 Демонстрационный бот на **Python + aiogram 3**, который в диалоге собирает заявку от клиента и мгновенно передаёт её администратору.
